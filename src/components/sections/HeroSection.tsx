@@ -1,85 +1,27 @@
-"use client";
-
-import React, { useState, useEffect } from "react";
+import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Star } from "lucide-react";
 import { heroSlides } from "@/data/siteData";
 import { GoogleGIcon } from "@/components/ui/GoogleGIcon";
+import { HeroCarousel } from "@/components/sections/HeroCarousel";
 
 export const HeroSection: React.FC = () => {
-  const [currentSlide, setCurrentSlide] = useState(0);
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
-    }, 4000);
-    return () => clearInterval(timer);
-  }, []);
-
   return (
     <section id="hero" className="pt-2 sm:pt-4 pb-12 sm:pb-16 lg:pb-20">
       <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Main Hero Container: rounded-[20px] rounded-tr-[80px] on mobile (in sync with inner slider), signature 200px top-right arch on tablet and desktop */}
-        <div className="relative overflow-hidden rounded-[20px] rounded-tr-[80px] sm:rounded-tr-[200px] shadow-2xl p-4 pt-4 sm:p-10 lg:p-14 xl:p-16 py-7 sm:py-12 lg:py-14 xl:py-16 text-white min-h-[calc(100vh-80px)] lg:min-h-[calc(100vh-50px)] flex flex-col justify-center bg-[#145E3F]">
-          {/* LCP Discoverable High-Priority Background Image */}
-          <Image
-            src="/images/bg.webp"
-            alt=""
-            fill
-            priority
-            fetchPriority="high"
-            sizes="(max-width: 1280px) 100vw, 1280px"
-            className="object-cover object-center pointer-events-none -z-0"
-          />
+        <div
+          className="relative overflow-hidden rounded-[20px] rounded-tr-[80px] sm:rounded-tr-[200px] shadow-2xl p-4 pt-4 sm:p-10 lg:p-14 xl:p-16 py-7 sm:py-12 lg:py-14 xl:py-16 text-white min-h-[calc(100vh-80px)] lg:min-h-[calc(100vh-50px)] flex flex-col justify-center bg-[#145E3F] bg-cover bg-center"
+          style={{ backgroundImage: "url('/images/bg.webp')" }}
+        >
           {/* 92% Forest Green Overlay */}
           <div className="absolute inset-0 bg-[#145E3F]/92 pointer-events-none z-[1]" />
 
           <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
             {/* Left Column: Clinic Image Carousel (5 cols) - Order 1 on mobile to sit at top */}
             <div className="lg:col-span-5 order-1 lg:order-1 flex justify-center">
-              <div className="relative w-full max-w-[480px] h-[260px] sm:h-[450px] lg:h-[490px] xl:h-[530px] rounded-[12px] rounded-tr-[64px] sm:rounded-[20px] sm:rounded-tr-[100px] overflow-hidden shadow-2xl bg-black/20">
-                {heroSlides.map((slide, index) => (
-                  <div
-                    key={slide.src}
-                    className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-                      index === currentSlide
-                        ? "opacity-100 z-10"
-                        : "opacity-0 z-0"
-                    }`}
-                  >
-                    <Image
-                      src={slide.src}
-                      alt={slide.alt}
-                      fill
-                      priority={index === 0}
-                      fetchPriority={index === 0 ? "high" : "auto"}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 480px, 480px"
-                      className="object-cover rounded-[12px] rounded-tr-[64px] sm:rounded-[20px] sm:rounded-tr-[100px]"
-                    />
-                  </div>
-                ))}
-
-                {/* Subtle Accessible Slide Indicators (40x40 touch target with 8px gap) */}
-                <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2">
-                  {heroSlides.map((_, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setCurrentSlide(idx)}
-                      className="w-10 h-10 p-2 cursor-pointer flex items-center justify-center rounded-full touch-manipulation focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
-                      aria-label={`Go to slide ${idx + 1}`}
-                    >
-                      <span
-                        className={`h-1.5 rounded-full transition-all duration-300 ${
-                          idx === currentSlide
-                            ? "w-6 bg-[#48A547]"
-                            : "w-2 bg-white/60 hover:bg-white"
-                        }`}
-                      />
-                    </button>
-                  ))}
-                </div>
-              </div>
+              <HeroCarousel slides={heroSlides} />
             </div>
 
             {/* Right Column: Hero Content & Expanded Typography (7 cols) - Order 2 on mobile */}
@@ -150,8 +92,7 @@ export const HeroSection: React.FC = () => {
                       src="/images/medicines.webp"
                       alt="Authentic Ayurvedic Medicines & Therapies"
                       fill
-                      priority
-                      fetchPriority="high"
+                      loading="lazy"
                       sizes="(max-width: 640px) 100vw, 300px"
                       className="object-cover corner-curve-medicine hover:scale-105 transition-transform duration-700 ease-out"
                     />

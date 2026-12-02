@@ -1,5 +1,4 @@
 import React from "react";
-import Image from "next/image";
 import { Stethoscope, HeartHandshake, ShieldCheck } from "lucide-react";
 import { whyChooseUsFeatures } from "@/data/siteData";
 
@@ -20,15 +19,10 @@ export const WhyChooseUs: React.FC = () => {
     >
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Mahogany Dark Container with adjusted mobile curve */}
-        <div className="relative overflow-hidden rounded-[20px] rounded-tr-[60px] sm:rounded-tr-[200px] shadow-2xl p-6 pt-9 sm:p-12 lg:p-16 text-white bg-[#20100B]">
-          <Image
-            src="/images/bg.webp"
-            alt=""
-            fill
-            loading="lazy"
-            sizes="(max-width: 1200px) 100vw, 1200px"
-            className="object-cover object-center pointer-events-none -z-0"
-          />
+        <div
+          className="relative overflow-hidden rounded-[20px] rounded-tr-[60px] sm:rounded-tr-[200px] shadow-2xl p-6 pt-9 sm:p-12 lg:p-16 text-white bg-[#20100B] bg-cover bg-center"
+          style={{ backgroundImage: "url('/images/bg.webp')" }}
+        >
           {/* Dark Overlay */}
           <div className="absolute inset-0 bg-[#20100B]/92 pointer-events-none z-[1]" />
 

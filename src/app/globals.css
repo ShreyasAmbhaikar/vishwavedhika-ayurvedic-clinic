@@ -99,3 +99,23 @@ p, span, a, button, input, select, textarea, div, li,
 .animate-marquee:hover {
   animation-play-state: paused;
 }
+
+@keyframes tickerMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-ticker-marquee {
+  display: inline-flex;
+  width: max-content;
+  animation: tickerMarquee 50s linear infinite;
+  will-change: transform;
+}
+
+.animate-ticker-marquee:hover {
+  animation-play-state: paused;
+}

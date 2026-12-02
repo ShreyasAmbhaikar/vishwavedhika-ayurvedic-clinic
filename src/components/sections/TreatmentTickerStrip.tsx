@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import Link from "next/link";
 import { Heart } from "lucide-react";
@@ -62,25 +60,6 @@ export const TreatmentTickerStrip: React.FC = () => {
       aria-label="Popular Ayurvedic Treatments and Specializations"
       className="relative w-full bg-[#D4EE5C] text-[#145E3F] border-y border-[#BBDC36] py-3 sm:py-3.5 overflow-hidden shadow-sm z-20 select-none"
     >
-      <style>{`
-        @keyframes tickerMarquee {
-          0% {
-            transform: translate3d(0, 0, 0);
-          }
-          100% {
-            transform: translate3d(-50%, 0, 0);
-          }
-        }
-        .animate-ticker-marquee {
-          display: inline-flex !important;
-          width: max-content !important;
-          animation: tickerMarquee 50s linear infinite !important;
-          will-change: transform;
-        }
-        .animate-ticker-marquee:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
       <div className="animate-ticker-marquee flex items-center whitespace-nowrap">
         {/* Render 4 sets (2 identical halves) for seamless, non-stop loop across all screen sizes */}
         {[...popularServices, ...popularServices, ...popularServices, ...popularServices].map(
