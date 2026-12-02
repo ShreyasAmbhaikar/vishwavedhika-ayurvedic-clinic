@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "Best Ayurvedic Clinic in Kharadi, Pune | Shri Vishwavedhika",
     description:
       "Shri Vishwavedhika Ayurvedic Clinic in Kharadi, Pune offers authentic Panchakarma, Garbha Sanskar & spine joint pain care by Dr. Manjiri Musmade / Lawande (BAMS).",
-    url: "https://vishwavedhikaayurveda.com",
+    url: "https://shreevishwavedhikaclinickharadi.com",
     siteName: "Shri Vishwavedhika Ayurvedic Clinic",
   },
 };

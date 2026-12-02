@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     title: "About Dr. Manjiri Musmade / Lawande / Lawande | Ayurvedic Doctor Kharadi Pune",
     description:
       "A clinic you can trust in Kharadi, Pune. Led by Dr. Manjiri Musmade / Lawande with specialized PGPP in Panchakarma and authentic classical Ayurvedic care.",
-    url: "https://vishwavedhikaayurveda.com/about-us",
+    url: "https://shreevishwavedhikaclinickharadi.com/about-us",
     siteName: siteConfig.name,
     images: [
       {
@@ -52,13 +52,13 @@ export default function AboutUsPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://vishwavedhikaayurveda.com",
+        item: "https://shreevishwavedhikaclinickharadi.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "About Us",
-        item: "https://vishwavedhikaayurveda.com/about-us",
+        item: "https://shreevishwavedhikaclinickharadi.com/about-us",
       },
     ],
   };

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Ayurvedic Treatments in Kharadi Pune | Shri Vishwavedhika",
     description:
       "Explore 26 authentic Ayurvedic & Panchakarma treatments in Kharadi, Pune: Kati Basti, Shirodhara, Garbha Sanskar, Suvarna Prashan, Child Health, Gut Health, Metabolic & detox care at Shri Vishwavedhika Clinic.",
-    url: "https://vishwavedhikaayurveda.com/treatments",
+    url: "https://shreevishwavedhikaclinickharadi.com/treatments",
     siteName: siteConfig.name,
   },
 };
@@ -35,13 +35,13 @@ export default function TreatmentsPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://vishwavedhikaayurveda.com",
+        item: "https://shreevishwavedhikaclinickharadi.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Treatments",
-        item: "https://vishwavedhikaayurveda.com/treatments",
+        item: "https://shreevishwavedhikaclinickharadi.com/treatments",
       },
     ],
   };

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Contact Vishwavedhika Ayurvedic Clinic | Kharadi, Pune",
     description:
       "Visit Shri Vishwavedhika Ayurvedic Clinic at Parmar Square, near Zensar, Kharadi, Pune. Call 076203 41397 / 096049 95998 / 097302 93777 or book your doctor consultation online today.",
-    url: "https://vishwavedhikaayurveda.com/contact-us",
+    url: "https://shreevishwavedhikaclinickharadi.com/contact-us",
     siteName: siteConfig.name,
     images: [
       {
@@ -45,13 +45,13 @@ export default function ContactUsPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://vishwavedhikaayurveda.com",
+        item: "https://shreevishwavedhikaclinickharadi.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Contact Us",
-        item: "https://vishwavedhikaayurveda.com/contact-us",
+        item: "https://shreevishwavedhikaclinickharadi.com/contact-us",
       },
     ],
   };

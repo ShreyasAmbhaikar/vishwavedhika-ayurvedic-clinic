@@ -4,7 +4,7 @@ import { servicesData } from "@/data/servicesData";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://vishwavedhikaayurveda.com";
+  const baseUrl = "https://shreevishwavedhikaclinickharadi.com";
   const lastModified = new Date();
 
   // Core Pages

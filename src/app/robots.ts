@@ -27,7 +27,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://vishwavedhikaayurveda.com/sitemap.xml",
-    host: "https://vishwavedhikaayurveda.com",
+    sitemap: "https://shreevishwavedhikaclinickharadi.com/sitemap.xml",
+    host: "https://shreevishwavedhikaclinickharadi.com",
   };
 }

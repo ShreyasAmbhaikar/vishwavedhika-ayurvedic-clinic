@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Ayurvedic Treatment Gallery | Kharadi, Pune Clinic",
     description:
       "Visual journey into authentic Ayurvedic treatments, herbal therapies, and patient care in Kharadi, Pune.",
-    url: "https://vishwavedhikaayurveda.com/treatment-gallery",
+    url: "https://shreevishwavedhikaclinickharadi.com/treatment-gallery",
     siteName: siteConfig.name,
     images: [
       {
@@ -40,13 +40,13 @@ export default function TreatmentGalleryPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://vishwavedhikaayurveda.com",
+        item: "https://shreevishwavedhikaclinickharadi.com",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Treatment Gallery",
-        item: "https://vishwavedhikaayurveda.com/treatment-gallery",
+        item: "https://shreevishwavedhikaclinickharadi.com/treatment-gallery",
       },
     ],
   };

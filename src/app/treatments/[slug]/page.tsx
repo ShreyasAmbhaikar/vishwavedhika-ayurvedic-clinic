@@ -97,7 +97,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       title: pageTitle,
       description: pageDescription,
-      url: `https://vishwavedhikaayurveda.com/treatments/${slug}`,
+      url: `https://shreevishwavedhikaclinickharadi.com/treatments/${slug}`,
       siteName: siteConfig.name,
       images: [
         {
@@ -128,8 +128,8 @@ export default async function ServiceDetailPage({ params }: PageProps) {
     "@graph": [
       {
         "@type": "MedicalWebPage",
-        "@id": `https://vishwavedhikaayurveda.com/treatments/${slug}#webpage`,
-        url: `https://vishwavedhikaayurveda.com/treatments/${slug}`,
+        "@id": `https://shreevishwavedhikaclinickharadi.com/treatments/${slug}#webpage`,
+        url: `https://shreevishwavedhikaclinickharadi.com/treatments/${slug}`,
         name: service.title,
         description: service.metaDescription || service.description,
         medicalAudience: {
@@ -144,25 +144,25 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       },
       {
         "@type": "BreadcrumbList",
-        "@id": `https://vishwavedhikaayurveda.com/treatments/${slug}#breadcrumb`,
+        "@id": `https://shreevishwavedhikaclinickharadi.com/treatments/${slug}#breadcrumb`,
         itemListElement: [
           {
             "@type": "ListItem",
             position: 1,
             name: "Home",
-            item: "https://vishwavedhikaayurveda.com",
+            item: "https://shreevishwavedhikaclinickharadi.com",
           },
           {
             "@type": "ListItem",
             position: 2,
             name: "Treatments",
-            item: "https://vishwavedhikaayurveda.com/treatments",
+            item: "https://shreevishwavedhikaclinickharadi.com/treatments",
           },
           {
             "@type": "ListItem",
             position: 3,
             name: service.breadcrumbLabel,
-            item: `https://vishwavedhikaayurveda.com/treatments/${slug}`,
+            item: `https://shreevishwavedhikaclinickharadi.com/treatments/${slug}`,
           },
         ],
       },
@@ -170,7 +170,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
         ? [
             {
               "@type": "FAQPage",
-              "@id": `https://vishwavedhikaayurveda.com/treatments/${slug}#faq`,
+              "@id": `https://shreevishwavedhikaclinickharadi.com/treatments/${slug}#faq`,
               mainEntity: service.faqs.map((faq) => ({
                 "@type": "Question",
                 name: faq.question,

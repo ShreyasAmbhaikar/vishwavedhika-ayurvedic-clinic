@@ -61,7 +61,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Dr. Manjiri Musmade / Lawande — Shri Vishwavedhika Ayurvedic Clinic" }],
   creator: "Shri Vishwavedhika Ayurvedic Clinic & Garbhsanskar, Panchkarma Centre",
-  metadataBase: new URL("https://vishwavedhikaayurveda.com"),
+  metadataBase: new URL("https://shreevishwavedhikaclinickharadi.com"),
   alternates: {
     canonical: "/",
   },
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     title: "Shri Vishwavedhika Ayurvedic Clinic | Kharadi, Pune",
     description:
       "Authentic Ayurvedic healing, traditional Panchakarma therapies, and Garbha Sanskar care in Kharadi, Pune under Dr. Manjiri Musmade / Lawande at Parmar Square.",
-    url: "https://vishwavedhikaayurveda.com",
+    url: "https://shreevishwavedhikaclinickharadi.com",
     siteName: siteConfig.name,
     images: [
       {
